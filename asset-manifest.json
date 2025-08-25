@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/interpretergym/static/css/main.e6c13ad2.css",
+    "main.js": "/interpretergym/static/js/main.d5e22c41.js",
+    "static/js/453.57672544.chunk.js": "/interpretergym/static/js/453.57672544.chunk.js",
+    "index.html": "/interpretergym/index.html",
+    "main.e6c13ad2.css.map": "/interpretergym/static/css/main.e6c13ad2.css.map",
+    "main.d5e22c41.js.map": "/interpretergym/static/js/main.d5e22c41.js.map",
+    "453.57672544.chunk.js.map": "/interpretergym/static/js/453.57672544.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.d5e22c41.js"
+  ]
+}
